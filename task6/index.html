@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>forms</title>
+</head>
+<body>
+    <form action="test.py" method="post">
+        <label for="name">Username:</label>
+        <input type="text" id="name" required placeholder="enter your name" name="name"><br><hr>
+        
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" placeholder="password must be strong" name="password"><br><hr>
+
+        <label for="mob">Mobile:</label>
+        <input type="tel" id="mob" placeholder="your phone number" name="Mobile"><br><hr> <!-- type is text because user may enter special character-->
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required  placeholder="enter your Email" name="Email"><br><hr>
+
+        <label for="sub">Subject:</label>
+        <input type="text" id="sub" placeholder="your favorite Subject" name="Subject"><br><hr>
+        <input type="number" value="4" hidden name="random number ">
+        <input type="reset" value="Empty form">
+        <input type="submit" value="Send Data">
+    </form>
+
+
+
+
+    <!-- --------------------------task2 --------------------------- -->
+     <h2>task2</h2>
+     <form >
+        <input type="range" value="400" min="100" max="500" step="50">
+     </form>
+</body>
+</html>
